@@ -1,0 +1,13 @@
+site_name: Docs-as-Code Sandbox
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - search.suggest
+markdown_extensions:
+  - admonition
+  - pymdownx.superfences
+nav:
+  - Home: index.md
+  - Guides:
+      - Quickstart Template: guides/quickstart-template.md
